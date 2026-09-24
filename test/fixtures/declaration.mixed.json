@@ -1,0 +1,4 @@
+{ "schema_version": "budgetgate.declaration.v1", "jobs": [
+  { "job": "a", "dimension": "d", "ceiling": 10, "owner": "o", "reason": "r" },
+  { "job": "c", "dimension": "d", "ceiling": 5, "owner": "o", "reason": "r" }
+] }

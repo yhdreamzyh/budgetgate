@@ -1,0 +1,19 @@
+{
+  "schema_version": "budgetgate.declaration.v1",
+  "jobs": [
+    {
+      "job": "unit-tests",
+      "dimension": "wall_clock_s",
+      "ceiling": 600,
+      "owner": "ci-rota",
+      "reason": "p95 240s over 30 runs"
+    },
+    {
+      "job": "e2e-suite",
+      "dimension": "wall_clock_s",
+      "ceiling": 1800,
+      "owner": "ci-rota",
+      "reason": "slowest observed 1120s"
+    }
+  ]
+}

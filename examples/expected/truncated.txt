@@ -1,0 +1,12 @@
+declaration: examples/plan.json
+journal:     examples/journal.truncated.json
+
+job          | dimension      | declared | realized | verdict
+unit-tests   | wall_clock_s   | 600      | 231      | PASS
+e2e-suite    | wall_clock_s   | 1800     | -        | ABSENT
+docker-build | runner_minutes | 20       | 17       | PASS
+api-build    | api_tokens     | 250000   | 184210   | PASS
+
+counts: PASS=3 OVER=0 UNDECLARED=0 ABSENT=1
+verdict: UNACCOUNTED - a job ran undeclared, or was declared and never accounted for in the journal.
+exit: 3

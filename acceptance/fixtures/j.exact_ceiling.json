@@ -1,0 +1,16 @@
+{
+  "schema_version": "budgetgate.journal.v1",
+  "run": "at1-boundary",
+  "rows": [
+    {
+      "job": "unit-tests",
+      "dimension": "wall_clock_s",
+      "realized": 600
+    },
+    {
+      "job": "e2e-suite",
+      "dimension": "wall_clock_s",
+      "realized": 1800
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "budgetgate.journal.v1",
+  "run": "local-example-truncated-journal",
+  "rows": [
+    { "job": "unit-tests", "dimension": "wall_clock_s", "realized": 231 },
+    { "job": "docker-build", "dimension": "runner_minutes", "realized": 17 },
+    { "job": "api-build", "dimension": "api_tokens", "realized": 184210 }
+  ]
+}

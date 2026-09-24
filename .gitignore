@@ -1,0 +1,5 @@
+# scratch / probe leftovers - never ship these
+tmp*.json
+.revF/
+node_modules/
+*.tgz

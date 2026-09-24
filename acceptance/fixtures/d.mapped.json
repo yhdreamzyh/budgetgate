@@ -1,0 +1,12 @@
+{
+  "schema_version": "budgetgate.declaration.v1",
+  "jobs": [
+    {
+      "job": "unit-tests",
+      "dimension": "wall_clock_s",
+      "ceiling": 600,
+      "owner": "ci-rota",
+      "reason": "r"
+    }
+  ]
+}

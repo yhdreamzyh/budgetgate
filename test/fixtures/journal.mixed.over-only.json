@@ -1,0 +1,4 @@
+{ "schema_version": "budgetgate.journal.v1", "rows": [
+  { "job": "a", "dimension": "d", "realized": 11 },
+  { "job": "c", "dimension": "d", "realized": 1 }
+] }

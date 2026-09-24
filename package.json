@@ -1,0 +1,33 @@
+{
+  "name": "budgetgate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fail-closed admission gate for declared per-job cost ceilings: reads a versioned declaration and a run journal, prints PASS / OVER / UNDECLARED / ABSENT per job, offline, no provider API.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "test",
+    "README.md",
+    "SPEC.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    ".github",
+    "examples",
+    "docs",
+    "acceptance"
+  ],
+  "scripts": {
+    "demo": "node src/plan.js examples/plan.json",
+    "test": "node --test",
+    "test:acceptance": "node --test acceptance/at.acceptance.js",
+    "pack:smoke": "npm pack --dry-run --json",
+    "demo:transcript": "node examples/demo-transcript.js"
+  },
+  "projectArchetype": "infra_project"
+}

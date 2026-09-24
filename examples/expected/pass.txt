@@ -1,0 +1,12 @@
+declaration: examples/plan.json
+journal:     examples/journal.pass.json
+
+job          | dimension      | declared | realized | verdict
+unit-tests   | wall_clock_s   | 600      | 231      | PASS
+e2e-suite    | wall_clock_s   | 1800     | 1088     | PASS
+docker-build | runner_minutes | 20       | 17       | PASS
+api-build    | api_tokens     | 250000   | 184210   | PASS
+
+counts: PASS=4 OVER=0 UNDECLARED=0 ABSENT=0
+verdict: CLEAN - every declared job accounted for and within ceiling.
+exit: 0

@@ -1,0 +1,11 @@
+{
+  "schema_version": "budgetgate.journal.v1",
+  "unmodeled_key": 9,
+  "rows": [
+    {
+      "job": "unit-tests",
+      "dimension": "wall_clock_s",
+      "realized": 1
+    }
+  ]
+}

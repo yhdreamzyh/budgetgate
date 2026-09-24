@@ -1,0 +1,33 @@
+{
+  "schema_version": "budgetgate.declaration.v1",
+  "jobs": [
+    {
+      "job": "unit-tests",
+      "dimension": "wall_clock_s",
+      "ceiling": 600,
+      "owner": "ci-rota",
+      "reason": "p95 over the last 30 runs is 240s; 2.5x headroom for matrix growth"
+    },
+    {
+      "job": "e2e-suite",
+      "dimension": "wall_clock_s",
+      "ceiling": 1800,
+      "owner": "ci-rota",
+      "reason": "slowest observed run is 1120s; ceiling raised once, in a commit that names this reason"
+    },
+    {
+      "job": "docker-build",
+      "dimension": "runner_minutes",
+      "ceiling": 20,
+      "owner": "infra",
+      "reason": "cold-cache build is 17 runner-minutes; above 20 the build is doing something unintended"
+    },
+    {
+      "job": "api-build",
+      "dimension": "api_tokens",
+      "ceiling": 250000,
+      "owner": "platform",
+      "reason": "generation step is capped at 250k tokens by design; over that the prompt grew without review"
+    }
+  ]
+}

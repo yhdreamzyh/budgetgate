@@ -1,0 +1,1 @@
+{ "schema_version": "budgetgate.declaration.v1", "jobs": [ { "job": "unit-tests", "dimension": "clock", "ceiling": 120, "owner": "o", "reason": "r" } ] }

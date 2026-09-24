@@ -1,0 +1,10 @@
+{
+  "schema_version": "budgetgate.journal.v1",
+  "run": "local-example-happy-path",
+  "rows": [
+    { "job": "unit-tests", "dimension": "wall_clock_s", "realized": 231 },
+    { "job": "e2e-suite", "dimension": "wall_clock_s", "realized": 1088 },
+    { "job": "docker-build", "dimension": "runner_minutes", "realized": 17 },
+    { "job": "api-build", "dimension": "api_tokens", "realized": 184210 }
+  ]
+}

@@ -1,0 +1,12 @@
+declaration: examples/plan.json
+journal:     examples/journal.over.json
+
+job          | dimension      | declared | realized | verdict
+unit-tests   | wall_clock_s   | 600      | 231      | PASS
+e2e-suite    | wall_clock_s   | 1800     | 1088     | PASS
+docker-build | runner_minutes | 20       | 26       | OVER
+api-build    | api_tokens     | 250000   | 184210   | PASS
+
+counts: PASS=3 OVER=1 UNDECLARED=0 ABSENT=0
+verdict: OVER - a realized value exceeded its declared ceiling.
+exit: 2
